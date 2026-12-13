@@ -1,0 +1,6 @@
+*.xlsx
+*.docx
+.env*
+.venv/
+.ipynb_checkpoints/
+__pycache__/
